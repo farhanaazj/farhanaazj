@@ -1,11 +1,20 @@
 # Hi, I'm Farhanaaz 👋
 
-MSc Data Science Student | Coventry University
+MSc Data Science Graduate | Coventry University, UK
 
 ## 🚀 Projects
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🏥 Obesity Prediction ML | KNN, Logistic Regression & Naive Bayes to predict obesity levels based on lifestyle data | [Open in Colab](https://colab.research.google.com/github/farhanaazj/obesity-prediction-ml/blob/main/Obesity_Analysis.ipynb) |
-| 🏙️ NYC Airbnb Big Data Analysis | PySpark & regression models to predict Airbnb pricing patterns with Tableau visualizations | [View Project](https://github.com/farhanaazj/nyc-airbnb-bigdata) |
 | 🛡️ Intrusion Detection System | ML-based network anomaly detection with interactive Streamlit dashboard | [View Project](https://github.com/farhanaazj/ml-intrusion-detection-system) |
+| 🏙️ NYC Airbnb Big Data Analysis | PySpark & regression models to predict Airbnb pricing patterns with Tableau visualizations | [View Project](https://github.com/farhanaazj/nyc-airbnb-bigdata) |
+| 🏥 Obesity Prediction ML | Classification models to predict obesity levels based on eating habits and physical activity data | [View Project](https://github.com/farhanaazj/obesity-prediction-ml) |
+
+## 🛠️ Technical Skills
+- **Languages:** Python
+- **ML/Data:** Scikit-learn, PySpark, Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Tableau, Power BI
+- **Databases:** SQL, NoSQL (MongoDB)
+- **Tools:** Streamlit, Excel, Google Colab, VS Code, GitHub
+
+📫 Reach me at: farhanaazj1403@gmail.com
