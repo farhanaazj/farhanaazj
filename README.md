@@ -1,4 +1,4 @@
-# Hi, I'm Farhanaaz 👋
+  # Hi, I'm Farhanaaz 👋
 
 MSc Data Science Graduate | Coventry University, UK
 📍 Chennai, India | 🔍 Open to Data Analyst, Business Analyst, Machine Learning, and Data Science opportunities
